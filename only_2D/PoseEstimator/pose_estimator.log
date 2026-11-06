@@ -1,0 +1,19 @@
+2026-11-04 17:25:01,842 [INFO] main: 启动 PoseEstimator v1.1.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-04 17:26:11,976 [INFO] main: 启动 PoseEstimator v1.1.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-04 17:26:17,358 [INFO] matplotlib.font_manager: generated new fontManager
+2026-11-04 17:26:22,980 [INFO] pose_engine: 骨架连线 19 条，关键点 17 个
+2026-11-04 17:26:22,980 [INFO] pose_engine: 模型加载完成，运行设备：cpu （CUDA 不可用，已使用 CPU 回退）
+2026-11-04 17:53:23,120 [INFO] pose_engine: flip_test = False
+2026-11-04 17:53:58,525 [INFO] pose_engine: flip_test = True
+2026-11-04 17:59:31,732 [INFO] main: 启动 PoseEstimator v1.1.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-04 17:59:37,483 [INFO] matplotlib.font_manager: generated new fontManager
+2026-11-04 17:59:40,967 [INFO] main: 启动 PoseEstimator v1.1.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-04 17:59:41,706 [INFO] pose_engine: 骨架连线 19 条，关键点 17 个
+2026-11-04 17:59:41,707 [INFO] pose_engine: 模型加载完成，运行设备：cpu （CUDA 不可用，已使用 CPU 回退）
+2026-11-04 17:59:47,585 [INFO] matplotlib.font_manager: generated new fontManager
+2026-11-04 17:59:50,089 [INFO] main: 启动 PoseEstimator v1.1.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-04 17:59:52,600 [INFO] pose_engine: 骨架连线 19 条，关键点 17 个
+2026-11-04 17:59:52,600 [INFO] pose_engine: 模型加载完成，运行设备：cpu （CUDA 不可用，已使用 CPU 回退）
+2026-11-04 17:59:52,764 [INFO] matplotlib.font_manager: generated new fontManager
+2026-11-04 17:59:58,498 [INFO] pose_engine: 骨架连线 19 条，关键点 17 个
+2026-11-04 17:59:58,498 [INFO] pose_engine: 模型加载完成，运行设备：cpu （CUDA 不可用，已使用 CPU 回退）
