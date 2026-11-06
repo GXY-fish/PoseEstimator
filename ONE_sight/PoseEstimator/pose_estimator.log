@@ -1,0 +1,56 @@
+2026-11-04 17:25:01,842 [INFO] main: 启动 PoseEstimator v1.1.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-04 17:26:11,976 [INFO] main: 启动 PoseEstimator v1.1.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-04 17:26:17,358 [INFO] matplotlib.font_manager: generated new fontManager
+2026-11-04 17:26:22,980 [INFO] pose_engine: 骨架连线 19 条，关键点 17 个
+2026-11-04 17:26:22,980 [INFO] pose_engine: 模型加载完成，运行设备：cpu （CUDA 不可用，已使用 CPU 回退）
+2026-11-04 17:53:23,120 [INFO] pose_engine: flip_test = False
+2026-11-04 17:53:58,525 [INFO] pose_engine: flip_test = True
+2026-11-04 17:59:31,732 [INFO] main: 启动 PoseEstimator v1.1.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-04 17:59:37,483 [INFO] matplotlib.font_manager: generated new fontManager
+2026-11-04 17:59:40,967 [INFO] main: 启动 PoseEstimator v1.1.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-04 17:59:41,706 [INFO] pose_engine: 骨架连线 19 条，关键点 17 个
+2026-11-04 17:59:41,707 [INFO] pose_engine: 模型加载完成，运行设备：cpu （CUDA 不可用，已使用 CPU 回退）
+2026-11-04 17:59:47,585 [INFO] matplotlib.font_manager: generated new fontManager
+2026-11-04 17:59:50,089 [INFO] main: 启动 PoseEstimator v1.1.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-04 17:59:52,600 [INFO] pose_engine: 骨架连线 19 条，关键点 17 个
+2026-11-04 17:59:52,600 [INFO] pose_engine: 模型加载完成，运行设备：cpu （CUDA 不可用，已使用 CPU 回退）
+2026-11-04 17:59:52,764 [INFO] matplotlib.font_manager: generated new fontManager
+2026-11-04 17:59:58,498 [INFO] pose_engine: 骨架连线 19 条，关键点 17 个
+2026-11-04 17:59:58,498 [INFO] pose_engine: 模型加载完成，运行设备：cpu （CUDA 不可用，已使用 CPU 回退）
+2026-11-04 19:20:51,550 [INFO] main: 启动 PoseEstimator v2.0.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-04 19:20:57,929 [INFO] matplotlib.font_manager: generated new fontManager
+2026-11-04 19:21:05,467 [INFO] pose_engine: 骨架连线 19 条，关键点 17 个
+2026-11-04 19:21:05,468 [INFO] pose_engine: 模型加载完成，运行设备：cpu （CUDA 不可用，已使用 CPU 回退）
+2026-11-04 19:21:06,071 [INFO] pose_engine_3d: 3D 模型加载完成，设备：cpu，窗口 243 帧，步长 81
+2026-11-04 19:21:37,428 [INFO] pose_preprocessor: 单人序列：有效帧 50/50
+2026-11-04 19:21:41,359 [INFO] pose_engine_3d: 3D 推理完成：50 帧，1 窗口，耗时 3.9 秒（12.73 FPS）
+2026-11-04 19:21:42,680 [INFO] visualizer_3d: 3D 动画已导出：C:\Users\coxfi\AppData\Local\Temp\pe3d_smoke\video\PoseEstimator_Output\3d_animation.html（50/50 帧，步长 1）
+2026-11-04 19:21:42,680 [INFO] video_processor: 3D 阶段完成：50 帧有效，耗时 3.9s
+2026-11-04 19:25:22,201 [INFO] main: 启动 PoseEstimator v2.0.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-04 19:25:28,631 [INFO] matplotlib.font_manager: generated new fontManager
+2026-11-04 19:25:35,977 [INFO] pose_engine: 骨架连线 19 条，关键点 17 个
+2026-11-04 19:25:35,978 [INFO] pose_engine: 模型加载完成，运行设备：cpu （CUDA 不可用，已使用 CPU 回退）
+2026-11-04 19:25:36,575 [INFO] pose_engine_3d: 3D 模型加载完成，设备：cpu，窗口 243 帧，步长 81
+2026-11-04 19:26:07,973 [INFO] pose_preprocessor: 单人序列：有效帧 50/50
+2026-11-04 19:26:11,719 [INFO] pose_engine_3d: 3D 推理完成：50 帧，1 窗口，耗时 3.7 秒（13.36 FPS）
+2026-11-04 19:26:13,064 [INFO] visualizer_3d: 3D 动画已导出：C:\Users\coxfi\AppData\Local\Temp\pe3d_smoke\video\PoseEstimator_Output\3d_animation.html（50/50 帧，步长 1）
+2026-11-04 19:26:13,065 [INFO] video_processor: 3D 阶段完成：50 帧有效，耗时 3.7s
+2026-11-05 10:25:28,784 [INFO] main: 启动 PoseEstimator v2.0.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-05 10:25:33,191 [INFO] matplotlib.font_manager: generated new fontManager
+2026-11-05 10:25:35,593 [INFO] pose_engine: 骨架连线 19 条，关键点 17 个
+2026-11-05 10:25:35,593 [INFO] pose_engine: 模型加载完成，运行设备：cpu （CUDA 不可用，已使用 CPU 回退）
+2026-11-05 10:25:50,505 [INFO] pose_engine_3d: 3D 模型加载完成，设备：cpu，窗口 243 帧，步长 81
+2026-11-05 10:28:40,778 [INFO] pose_preprocessor: 单人序列：有效帧 262/262
+2026-11-05 10:28:50,460 [INFO] pose_engine_3d: 3D 推理完成：262 帧，2 窗口，耗时 9.7 秒（27.10 FPS）
+2026-11-05 10:28:51,979 [INFO] visualizer_3d: 3D 动画已导出：C:\Users\coxfi\Desktop\PoseEstimator_Output\3d_animation.html（262/262 帧，步长 1）
+2026-11-05 10:28:51,979 [INFO] video_processor: 3D 阶段完成：262 帧有效，耗时 9.7s
+2026-11-05 10:35:50,825 [INFO] main: 启动 PoseEstimator v2.0.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-05 10:35:59,684 [INFO] matplotlib.font_manager: generated new fontManager
+2026-11-05 10:36:06,789 [INFO] pose_engine: 骨架连线 19 条，关键点 17 个
+2026-11-05 10:36:06,789 [INFO] pose_engine: 模型加载完成，运行设备：cpu （CUDA 不可用，已使用 CPU 回退）
+2026-11-05 10:36:07,209 [INFO] pose_engine_3d: 3D 模型加载完成，设备：cpu，窗口 243 帧，步长 81
+2026-11-05 10:38:17,772 [INFO] pose_preprocessor: 单人序列：有效帧 0/230
+2026-11-05 10:38:17,782 [WARNING] pose_preprocessor: 归一化后仍有 230 帧无有效关键点，按 0 填充
+2026-11-05 10:38:24,132 [INFO] pose_engine_3d: 3D 推理完成：230 帧，1 窗口，耗时 6.4 秒（36.22 FPS）
+2026-11-05 10:38:25,799 [INFO] visualizer_3d: 3D 动画已导出：C:\Users\coxfi\Documents\Trae-CN\temp_20261104_01\eval_user_video_20261105\PoseEstimator_Output\3d_animation.html（230/230 帧，步长 1）
+2026-11-05 10:38:25,800 [INFO] video_processor: 3D 阶段完成：0 帧有效，耗时 6.4s
