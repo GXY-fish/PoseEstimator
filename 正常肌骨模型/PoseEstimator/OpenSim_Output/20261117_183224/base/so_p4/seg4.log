@@ -1,0 +1,708 @@
+[info] AbstractTool SO_basep4 loading model C:/Users/coxfi/Desktop/PoseEstimator/opensim_env/data/rajagopal/Rajagopal2016.osim
+[info] Updating Model file from 40000 to latest format...
+[info] Loaded model Rajagopal2016 from file C:/Users/coxfi/Desktop/PoseEstimator/opensim_env/data/rajagopal/Rajagopal2016.osim
+[info] No external loads will be applied (external loads file not specified).
+[info] Loading coordinates from file 'C:/Users/coxfi/Desktop/PoseEstimator/OpenSim_Output/20261117_183224/base/ik_base.mot'.
+[info] Storage: read data file = C:/Users/coxfi/Desktop/PoseEstimator/OpenSim_Output/20261117_183224/base/ik_base.mot (nr=262 nc=172)
+[info] Found 262 state vectors with time stamps ranging from 0 to 8.7087.
+[info] Executing the analyses from 5.8058 to 7.240567...
+[warning] SimTK Exception thrown at InteriorPointOptimizer.cpp:265:
+  Optimizer failed: Ipopt: Infeasible problem detected (status 2)
+[warning] OPTIMIZATION FAILED...
+[warning] StaticOptimization.record: The optimizer could not find a solution at time = 5.8058.
+[warning] The model appears unsuitable for static optimization.
+Try appending the model with additional force(s) or locking joint(s) to reduce the following acceleration constraint violation(s):
+   pelvis_tilt: constraint violation = -0.0374865
+   pelvis_list: constraint violation = 0.0721522
+   pelvis_rotation: constraint violation = -2.80105
+   pelvis_tx: constraint violation = -0.0790287
+   pelvis_ty: constraint violation = 9.09117
+   pelvis_tz: constraint violation = 0.231282
+   hip_flexion_r: constraint violation = 0.764137
+   hip_adduction_r: constraint violation = 0.295081
+   hip_rotation_r: constraint violation = -2.19465
+   hip_flexion_l: constraint violation = -0.0245314
+   hip_adduction_l: constraint violation = -0.51994
+   hip_rotation_l: constraint violation = 1.00439
+   knee_angle_r: constraint violation = 0.878834
+   knee_angle_l: constraint violation = 0.107854
+   ankle_angle_r: constraint violation = 16.2968
+   ankle_angle_l: constraint violation = 13.4599
+   elv_angle_r: constraint violation = -5.61803
+   elv_angle_l: constraint violation = -14.2057
+   elbow_flex_r: constraint violation = 60.3509
+   elbow_flex_l: constraint violation = 40.3458
+
+time = 5.8058 Performance = 24.880772052029986 Constraint violation = 77.77050863390916
+[info] Bounds for 'addbrev_r': 0.01 to 1.
+[info] Bounds for 'addlong_r': 0.01 to 1.
+[info] Bounds for 'addmagDist_r': 0.01 to 1.
+[info] Bounds for 'addmagIsch_r': 0.01 to 1.
+[info] Bounds for 'addmagMid_r': 0.01 to 1.
+[info] Bounds for 'addmagProx_r': 0.01 to 1.
+[info] Bounds for 'bflh140_r': 0.01 to 1.
+[info] Bounds for 'bfsh140_r': 0.01 to 1.
+[info] Bounds for 'edl_r': 0.01 to 1.
+[info] Bounds for 'ehl_r': 0.01 to 1.
+[info] Bounds for 'fdl_r': 0.01 to 1.
+[info] Bounds for 'fhl_r': 0.01 to 1.
+[info] Bounds for 'gaslat140_r': 0.01 to 1.
+[info] Bounds for 'gasmed_r': 0.01 to 1.
+[info] Bounds for 'glmax1_r': 0.01 to 1.
+[info] Bounds for 'glmax2_r': 0.01 to 1.
+[info] Bounds for 'glmax3_r': 0.01 to 1.
+[info] Bounds for 'glmed1_r': 0.01 to 1.
+[info] Bounds for 'glmed2_r': 0.01 to 1.
+[info] Bounds for 'glmed3_r': 0.01 to 1.
+[info] Bounds for 'glmin1_r': 0.01 to 1.
+[info] Bounds for 'glmin2_r': 0.01 to 1.
+[info] Bounds for 'glmin3_r': 0.01 to 1.
+[info] Bounds for 'grac_r': 0.01 to 1.
+[info] Bounds for 'iliacus_r': 0.01 to 1.
+[info] Bounds for 'perbrev_r': 0.01 to 1.
+[info] Bounds for 'perlong_r': 0.01 to 1.
+[info] Bounds for 'piri_r': 0.01 to 1.
+[info] Bounds for 'psoas_r': 0.01 to 1.
+[info] Bounds for 'recfem_r': 0.01 to 1.
+[info] Bounds for 'sart_r': 0.01 to 1.
+[info] Bounds for 'semimem_r': 0.01 to 1.
+[info] Bounds for 'semiten_r': 0.01 to 1.
+[info] Bounds for 'soleus_r': 0.01 to 1.
+[info] Bounds for 'tfl_r': 0.01 to 1.
+[info] Bounds for 'tibant_r': 0.01 to 1.
+[info] Bounds for 'tibpost_r': 0.01 to 1.
+[info] Bounds for 'vasint_r': 0.01 to 1.
+[info] Bounds for 'vaslat140_r': 0.01 to 1.
+[info] Bounds for 'vasmed_r': 0.01 to 1.
+[info] Bounds for 'addbrev_l': 0.01 to 1.
+[info] Bounds for 'addlong_l': 0.01 to 1.
+[info] Bounds for 'addmagDist_l': 0.01 to 1.
+[info] Bounds for 'addmagIsch_l': 0.01 to 1.
+[info] Bounds for 'addmagMid_l': 0.01 to 1.
+[info] Bounds for 'addmagProx_l': 0.01 to 1.
+[info] Bounds for 'bflh140_l': 0.01 to 1.
+[info] Bounds for 'bfsh140_l': 0.01 to 1.
+[info] Bounds for 'edl_l': 0.01 to 1.
+[info] Bounds for 'ehl_l': 0.01 to 1.
+[info] Bounds for 'fdl_l': 0.01 to 1.
+[info] Bounds for 'fhl_l': 0.01 to 1.
+[info] Bounds for 'gaslat140_l': 0.01 to 1.
+[info] Bounds for 'gasmed_l': 0.01 to 1.
+[info] Bounds for 'glmax1_l': 0.01 to 1.
+[info] Bounds for 'glmax2_l': 0.01 to 1.
+[info] Bounds for 'glmax3_l': 0.01 to 1.
+[info] Bounds for 'glmed1_l': 0.01 to 1.
+[info] Bounds for 'glmed2_l': 0.01 to 1.
+[info] Bounds for 'glmed3_l': 0.01 to 1.
+[info] Bounds for 'glmin1_l': 0.01 to 1.
+[info] Bounds for 'glmin2_l': 0.01 to 1.
+[info] Bounds for 'glmin3_l': 0.01 to 1.
+[info] Bounds for 'grac_l': 0.01 to 1.
+[info] Bounds for 'iliacus_l': 0.01 to 1.
+[info] Bounds for 'perbrev_l': 0.01 to 1.
+[info] Bounds for 'perlong_l': 0.01 to 1.
+[info] Bounds for 'piri_l': 0.01 to 1.
+[info] Bounds for 'psoas_l': 0.01 to 1.
+[info] Bounds for 'recfem_l': 0.01 to 1.
+[info] Bounds for 'sart_l': 0.01 to 1.
+[info] Bounds for 'semimem_l': 0.01 to 1.
+[info] Bounds for 'semiten_l': 0.01 to 1.
+[info] Bounds for 'soleus_l': 0.01 to 1.
+[info] Bounds for 'tfl_l': 0.01 to 1.
+[info] Bounds for 'tibant_l': 0.01 to 1.
+[info] Bounds for 'tibpost_l': 0.01 to 1.
+[info] Bounds for 'vasint_l': 0.01 to 1.
+[info] Bounds for 'vaslat140_l': 0.01 to 1.
+[info] Bounds for 'vasmed_l': 0.01 to 1.
+[info] Bounds for 'Ps_L1_VB_r': 0.01 to 1.
+[info] Bounds for 'Ps_L1_TP_r': 0.01 to 1.
+[info] Bounds for 'Ps_L1_L2_IVD_r': 0.01 to 1.
+[info] Bounds for 'Ps_L2_TP_r': 0.01 to 1.
+[info] Bounds for 'Ps_L2_L3_IVD_r': 0.01 to 1.
+[info] Bounds for 'Ps_L3_TP_r': 0.01 to 1.
+[info] Bounds for 'Ps_L3_L4_IVD_r': 0.01 to 1.
+[info] Bounds for 'Ps_L4_TP_r': 0.01 to 1.
+[info] Bounds for 'Ps_L4_L5_IVD_r': 0.01 to 1.
+[info] Bounds for 'Ps_L5_TP_r': 0.01 to 1.
+[info] Bounds for 'Ps_L5_VB_r': 0.01 to 1.
+[info] Bounds for 'Ps_L1_VB_l': 0.01 to 1.
+[info] Bounds for 'Ps_L1_TP_l': 0.01 to 1.
+[info] Bounds for 'Ps_L1_L2_IVD_l': 0.01 to 1.
+[info] Bounds for 'Ps_L2_TP_l': 0.01 to 1.
+[info] Bounds for 'Ps_L2_L3_IVD_l': 0.01 to 1.
+[info] Bounds for 'Ps_L3_TP_l': 0.01 to 1.
+[info] Bounds for 'Ps_L3_L4_IVD_l': 0.01 to 1.
+[info] Bounds for 'Ps_L4_TP_l': 0.01 to 1.
+[info] Bounds for 'Ps_L4_L5_IVD_l': 0.01 to 1.
+[info] Bounds for 'Ps_L5_TP_l': 0.01 to 1.
+[info] Bounds for 'Ps_L5_VB_l': 0.01 to 1.
+[info] Bounds for 'rect_abd_l': 0.01 to 1.
+[info] Bounds for 'rect_abd_r': 0.01 to 1.
+[info] Bounds for 'IL_L1_r': 0.01 to 1.
+[info] Bounds for 'IL_L2_r': 0.01 to 1.
+[info] Bounds for 'IL_L3_r': 0.01 to 1.
+[info] Bounds for 'IL_L4_r': 0.01 to 1.
+[info] Bounds for 'IL_L1_l': 0.01 to 1.
+[info] Bounds for 'IL_L2_l': 0.01 to 1.
+[info] Bounds for 'IL_L3_l': 0.01 to 1.
+[info] Bounds for 'IL_L4_l': 0.01 to 1.
+[info] Bounds for 'IL_R5_r': 0.01 to 1.
+[info] Bounds for 'IL_R6_r': 0.01 to 1.
+[info] Bounds for 'IL_R7_r': 0.01 to 1.
+[info] Bounds for 'IL_R8_r': 0.01 to 1.
+[info] Bounds for 'IL_R9_r': 0.01 to 1.
+[info] Bounds for 'IL_R10_r': 0.01 to 1.
+[info] Bounds for 'IL_R11_r': 0.01 to 1.
+[info] Bounds for 'IL_R12_r': 0.01 to 1.
+[info] Bounds for 'IL_R5_l': 0.01 to 1.
+[info] Bounds for 'IL_R6_l': 0.01 to 1.
+[info] Bounds for 'IL_R7_l': 0.01 to 1.
+[info] Bounds for 'IL_R8_l': 0.01 to 1.
+[info] Bounds for 'IL_R9_l': 0.01 to 1.
+[info] Bounds for 'IL_R10_l': 0.01 to 1.
+[info] Bounds for 'IL_R11_l': 0.01 to 1.
+[info] Bounds for 'IL_R12_l': 0.01 to 1.
+[info] Bounds for 'LTpT_T1_r': 0.01 to 1.
+[info] Bounds for 'LTpT_T2_r': 0.01 to 1.
+[info] Bounds for 'LTpT_T3_r': 0.01 to 1.
+[info] Bounds for 'LTpT_T4_r': 0.01 to 1.
+[info] Bounds for 'LTpT_T5_r': 0.01 to 1.
+[info] Bounds for 'LTpT_T6_r': 0.01 to 1.
+[info] Bounds for 'LTpT_T7_r': 0.01 to 1.
+[info] Bounds for 'LTpT_T8_r': 0.01 to 1.
+[info] Bounds for 'LTpT_T9_r': 0.01 to 1.
+[info] Bounds for 'LTpT_T10_r': 0.01 to 1.
+[info] Bounds for 'LTpT_T11_r': 0.01 to 1.
+[info] Bounds for 'LTpT_T12_r': 0.01 to 1.
+[info] Bounds for 'LTpT_R4_r': 0.01 to 1.
+[info] Bounds for 'LTpT_R5_r': 0.01 to 1.
+[info] Bounds for 'LTpT_R6_r': 0.01 to 1.
+[info] Bounds for 'LTpT_R7_r': 0.01 to 1.
+[info] Bounds for 'LTpT_R8_r': 0.01 to 1.
+[info] Bounds for 'LTpT_R9_r': 0.01 to 1.
+[info] Bounds for 'LTpT_R10_r': 0.01 to 1.
+[info] Bounds for 'LTpT_R11_r': 0.01 to 1.
+[info] Bounds for 'LTpT_R12_r': 0.01 to 1.
+[info] Bounds for 'LTpT_T1_l': 0.01 to 1.
+[info] Bounds for 'LTpT_T2_l': 0.01 to 1.
+[info] Bounds for 'LTpT_T3_l': 0.01 to 1.
+[info] Bounds for 'LTpT_T4_l': 0.01 to 1.
+[info] Bounds for 'LTpT_T5_l': 0.01 to 1.
+[info] Bounds for 'LTpT_T6_l': 0.01 to 1.
+[info] Bounds for 'LTpT_T7_l': 0.01 to 1.
+[info] Bounds for 'LTpT_T8_l': 0.01 to 1.
+[info] Bounds for 'LTpT_T9_l': 0.01 to 1.
+[info] Bounds for 'LTpT_T10_l': 0.01 to 1.
+[info] Bounds for 'LTpT_T11_l': 0.01 to 1.
+[info] Bounds for 'LTpT_T12_l': 0.01 to 1.
+[info] Bounds for 'LTpT_R4_l': 0.01 to 1.
+[info] Bounds for 'LTpT_R5_l': 0.01 to 1.
+[info] Bounds for 'LTpT_R6_l': 0.01 to 1.
+[info] Bounds for 'LTpT_R7_l': 0.01 to 1.
+[info] Bounds for 'LTpT_R8_l': 0.01 to 1.
+[info] Bounds for 'LTpT_R9_l': 0.01 to 1.
+[info] Bounds for 'LTpT_R10_l': 0.01 to 1.
+[info] Bounds for 'LTpT_R11_l': 0.01 to 1.
+[info] Bounds for 'LTpT_R12_l': 0.01 to 1.
+[info] Bounds for 'LTpL_L5_r': 0.01 to 1.
+[info] Bounds for 'LTpL_L4_r': 0.01 to 1.
+[info] Bounds for 'LTpL_L3_r': 0.01 to 1.
+[info] Bounds for 'LTpL_L2_r': 0.01 to 1.
+[info] Bounds for 'LTpL_L1_r': 0.01 to 1.
+[info] Bounds for 'LTpL_L5_l': 0.01 to 1.
+[info] Bounds for 'LTpL_L4_l': 0.01 to 1.
+[info] Bounds for 'LTpL_L3_l': 0.01 to 1.
+[info] Bounds for 'LTpL_L2_l': 0.01 to 1.
+[info] Bounds for 'LTpL_L1_l': 0.01 to 1.
+[info] Bounds for 'QL_post_I_1-L3_r': 0.01 to 1.
+[info] Bounds for 'QL_post_I_2-L4_r': 0.01 to 1.
+[info] Bounds for 'QL_post_I_2-L3_r': 0.01 to 1.
+[info] Bounds for 'QL_post_I_2-L2_r': 0.01 to 1.
+[info] Bounds for 'QL_post_I_3-L1_r': 0.01 to 1.
+[info] Bounds for 'QL_post_I_3-L2_r': 0.01 to 1.
+[info] Bounds for 'QL_post_I_3-L3_r': 0.01 to 1.
+[info] Bounds for 'QL_post_I_1-L3_l': 0.01 to 1.
+[info] Bounds for 'QL_post_I_2-L4_l': 0.01 to 1.
+[info] Bounds for 'QL_post_I_2-L3_l': 0.01 to 1.
+[info] Bounds for 'QL_post_I_2-L2_l': 0.01 to 1.
+[info] Bounds for 'QL_post_I_3-L1_l': 0.01 to 1.
+[info] Bounds for 'QL_post_I_3-L2_l': 0.01 to 1.
+[info] Bounds for 'QL_post_I_3-L3_l': 0.01 to 1.
+[info] Bounds for 'QL_mid_L3-12_3_r': 0.01 to 1.
+[info] Bounds for 'QL_mid_L3-12_2_r': 0.01 to 1.
+[info] Bounds for 'QL_mid_L3-12_1_r': 0.01 to 1.
+[info] Bounds for 'QL_mid_L2-12_1_r': 0.01 to 1.
+[info] Bounds for 'QL_mid_L4-12_3_r': 0.01 to 1.
+[info] Bounds for 'QL_mid_L3-12_3_l': 0.01 to 1.
+[info] Bounds for 'QL_mid_L3-12_2_l': 0.01 to 1.
+[info] Bounds for 'QL_mid_L3-12_1_l': 0.01 to 1.
+[info] Bounds for 'QL_mid_L2-12_1_l': 0.01 to 1.
+[info] Bounds for 'QL_mid_L4-12_3_l': 0.01 to 1.
+[info] Bounds for 'QL_ant_I_2-T12_r': 0.01 to 1.
+[info] Bounds for 'QL_ant_I_3-T12_r': 0.01 to 1.
+[info] Bounds for 'QL_ant_I_2-12_1_r': 0.01 to 1.
+[info] Bounds for 'QL_ant_I_3-12_1_r': 0.01 to 1.
+[info] Bounds for 'QL_ant_I_3-12_2_r': 0.01 to 1.
+[info] Bounds for 'QL_ant_I_3-12_3_r': 0.01 to 1.
+[info] Bounds for 'QL_ant_I_2-T12_l': 0.01 to 1.
+[info] Bounds for 'QL_ant_I_3-T12_l': 0.01 to 1.
+[info] Bounds for 'QL_ant_I_2-12_1_l': 0.01 to 1.
+[info] Bounds for 'QL_ant_I_3-12_1_l': 0.01 to 1.
+[info] Bounds for 'QL_ant_I_3-12_2_l': 0.01 to 1.
+[info] Bounds for 'QL_ant_I_3-12_3_l': 0.01 to 1.
+[info] Bounds for 'MF_m1s_r': 0.01 to 1.
+[info] Bounds for 'MF_m1t_1_r': 0.01 to 1.
+[info] Bounds for 'MF_m1t_2_r': 0.01 to 1.
+[info] Bounds for 'MF_m1t_3_r': 0.01 to 1.
+[info] Bounds for 'MF_m2s_r': 0.01 to 1.
+[info] Bounds for 'MF_m2t_1_r': 0.01 to 1.
+[info] Bounds for 'MF_m2t_2_r': 0.01 to 1.
+[info] Bounds for 'MF_m2t_3_r': 0.01 to 1.
+[info] Bounds for 'MF_m3s_r': 0.01 to 1.
+[info] Bounds for 'MF_m3t_1_r': 0.01 to 1.
+[info] Bounds for 'MF_m3t_2_r': 0.01 to 1.
+[info] Bounds for 'MF_m3t_3_r': 0.01 to 1.
+[info] Bounds for 'MF_m4s_r': 0.01 to 1.
+[info] Bounds for 'MF_m4t_1_r': 0.01 to 1.
+[info] Bounds for 'MF_m4t_2_r': 0.01 to 1.
+[info] Bounds for 'MF_m4t_3_r': 0.01 to 1.
+[info] Bounds for 'MF_m5s_r': 0.01 to 1.
+[info] Bounds for 'MF_m5t_1_r': 0.01 to 1.
+[info] Bounds for 'MF_m5t_2_r': 0.01 to 1.
+[info] Bounds for 'MF_m5t_3_r': 0.01 to 1.
+[info] Bounds for 'MF_m1_laminar_r': 0.01 to 1.
+[info] Bounds for 'MF_m2_laminar_r': 0.01 to 1.
+[info] Bounds for 'MF_m3_laminar_r': 0.01 to 1.
+[info] Bounds for 'MF_m4_laminar_r': 0.01 to 1.
+[info] Bounds for 'MF_m5_laminar_r': 0.01 to 1.
+[info] Bounds for 'MF_m1s_l': 0.01 to 1.
+[info] Bounds for 'MF_m1t_1_l': 0.01 to 1.
+[info] Bounds for 'MF_m1t_2_l': 0.01 to 1.
+[info] Bounds for 'MF_m1t_3_l': 0.01 to 1.
+[info] Bounds for 'MF_m2s_l': 0.01 to 1.
+[info] Bounds for 'MF_m2t_1_l': 0.01 to 1.
+[info] Bounds for 'MF_m2t_2_l': 0.01 to 1.
+[info] Bounds for 'MF_m2t_3_l': 0.01 to 1.
+[info] Bounds for 'MF_m3s_l': 0.01 to 1.
+[info] Bounds for 'MF_m3t_1_l': 0.01 to 1.
+[info] Bounds for 'MF_m3t_2_l': 0.01 to 1.
+[info] Bounds for 'MF_m3t_3_l': 0.01 to 1.
+[info] Bounds for 'MF_m4s_l': 0.01 to 1.
+[info] Bounds for 'MF_m4t_1_l': 0.01 to 1.
+[info] Bounds for 'MF_m4t_2_l': 0.01 to 1.
+[info] Bounds for 'MF_m4t_3_l': 0.01 to 1.
+[info] Bounds for 'MF_m5s_l': 0.01 to 1.
+[info] Bounds for 'MF_m5t_1_l': 0.01 to 1.
+[info] Bounds for 'MF_m5t_2_l': 0.01 to 1.
+[info] Bounds for 'MF_m5t_3_l': 0.01 to 1.
+[info] Bounds for 'MF_m1_laminar_l': 0.01 to 1.
+[info] Bounds for 'MF_m2_laminar_l': 0.01 to 1.
+[info] Bounds for 'MF_m3_laminar_l': 0.01 to 1.
+[info] Bounds for 'MF_m4_laminar_l': 0.01 to 1.
+[info] Bounds for 'MF_m5_laminar_l': 0.01 to 1.
+[info] Bounds for 'E0_R5_r': 0.01 to 1.
+[info] Bounds for 'E0_R6_r': 0.01 to 1.
+[info] Bounds for 'E0_R7_r': 0.01 to 1.
+[info] Bounds for 'E0_R8_r': 0.01 to 1.
+[info] Bounds for 'E0_R9_r': 0.01 to 1.
+[info] Bounds for 'E0_R10_r': 0.01 to 1.
+[info] Bounds for 'E0_R11_r': 0.01 to 1.
+[info] Bounds for 'E0_R12_r': 0.01 to 1.
+[info] Bounds for 'E0_R5_l': 0.01 to 1.
+[info] Bounds for 'E0_R6_l': 0.01 to 1.
+[info] Bounds for 'E0_R7_l': 0.01 to 1.
+[info] Bounds for 'E0_R8_l': 0.01 to 1.
+[info] Bounds for 'E0_R9_l': 0.01 to 1.
+[info] Bounds for 'E0_R10_l': 0.01 to 1.
+[info] Bounds for 'E0_R11_l': 0.01 to 1.
+[info] Bounds for 'E0_R12_l': 0.01 to 1.
+[info] Bounds for 'IO1_r': 0.01 to 1.
+[info] Bounds for 'IO2_r': 0.01 to 1.
+[info] Bounds for 'IO3_r': 0.01 to 1.
+[info] Bounds for 'IO4_r': 0.01 to 1.
+[info] Bounds for 'IO5_r': 0.01 to 1.
+[info] Bounds for 'IO6_r': 0.01 to 1.
+[info] Bounds for 'IO1_l': 0.01 to 1.
+[info] Bounds for 'IO2_l': 0.01 to 1.
+[info] Bounds for 'IO3_l': 0.01 to 1.
+[info] Bounds for 'IO4_l': 0.01 to 1.
+[info] Bounds for 'IO5_l': 0.01 to 1.
+[info] Bounds for 'IO6_l': 0.01 to 1.
+[info] Bounds for 'LD_L1_r': 0.01 to 1.
+[info] Bounds for 'LD_L2_r': 0.01 to 1.
+[info] Bounds for 'LD_L3_r': 0.01 to 1.
+[info] Bounds for 'LD_L4_r': 0.01 to 1.
+[info] Bounds for 'LD_L5_r': 0.01 to 1.
+[info] Bounds for 'LD_T12_r': 0.01 to 1.
+[info] Bounds for 'LD_T11_r': 0.01 to 1.
+[info] Bounds for 'LD_T10_r': 0.01 to 1.
+[info] Bounds for 'LD_T9_r': 0.01 to 1.
+[info] Bounds for 'LD_T8_r': 0.01 to 1.
+[info] Bounds for 'LD_T7_r': 0.01 to 1.
+[info] Bounds for 'LD_R12_r': 0.01 to 1.
+[info] Bounds for 'LD_R11_r': 0.01 to 1.
+[info] Bounds for 'LD_Il_r': 0.01 to 1.
+[info] Bounds for 'LD_L1_l': 0.01 to 1.
+[info] Bounds for 'LD_L2_l': 0.01 to 1.
+[info] Bounds for 'LD_L3_l': 0.01 to 1.
+[info] Bounds for 'LD_L4_l': 0.01 to 1.
+[info] Bounds for 'LD_L5_l': 0.01 to 1.
+[info] Bounds for 'LD_T12_l': 0.01 to 1.
+[info] Bounds for 'LD_T11_l': 0.01 to 1.
+[info] Bounds for 'LD_T10_l': 0.01 to 1.
+[info] Bounds for 'LD_T9_l': 0.01 to 1.
+[info] Bounds for 'LD_T8_l': 0.01 to 1.
+[info] Bounds for 'LD_T7_l': 0.01 to 1.
+[info] Bounds for 'LD_R12_l': 0.01 to 1.
+[info] Bounds for 'LD_R11_l': 0.01 to 1.
+[info] Bounds for 'LD_Il_l': 0.01 to 1.
+[info] Bounds for 'stern_mast': 0.01 to 1.
+[info] Bounds for 'cleid_mast': 0.01 to 1.
+[info] Bounds for 'cleid_occ': 0.01 to 1.
+[info] Bounds for 'scalenus_ant': 0.01 to 1.
+[info] Bounds for 'scalenus_med': 0.01 to 1.
+[info] Bounds for 'scalenus_post': 0.01 to 1.
+[info] Bounds for 'long_col_c1thx': 0.01 to 1.
+[info] Bounds for 'long_col_c5thx': 0.01 to 1.
+[info] Bounds for 'trap_cl': 0.01 to 1.
+[info] Bounds for 'trap_acr_scap': 0.01 to 1.
+[info] Bounds for 'trap_acr_T1': 0.01 to 1.
+[info] Bounds for 'trap_acr_T2': 0.01 to 1.
+[info] Bounds for 'trap_acr_T3': 0.01 to 1.
+[info] Bounds for 'trap_inf_T4': 0.01 to 1.
+[info] Bounds for 'trap_inf_T5': 0.01 to 1.
+[info] Bounds for 'trap_inf_T6': 0.01 to 1.
+[info] Bounds for 'trap_inf_T7': 0.01 to 1.
+[info] Bounds for 'trap_inf_T8': 0.01 to 1.
+[info] Bounds for 'trap_inf_T9': 0.01 to 1.
+[info] Bounds for 'trap_inf_T10': 0.01 to 1.
+[info] Bounds for 'trap_inf_T11': 0.01 to 1.
+[info] Bounds for 'trap_inf_T12': 0.01 to 1.
+[info] Bounds for 'splen_cap_skl_T1': 0.01 to 1.
+[info] Bounds for 'splen_cap_skl_T2': 0.01 to 1.
+[info] Bounds for 'splen_cerv_c3_T3': 0.01 to 1.
+[info] Bounds for 'splen_cerv_c3_T4': 0.01 to 1.
+[info] Bounds for 'splen_cerv_c3_T5': 0.01 to 1.
+[info] Bounds for 'splen_cerv_c3_T6': 0.01 to 1.
+[info] Bounds for 'semi_cap_sklthx': 0.01 to 1.
+[info] Bounds for 'semi_cerv_c3thx': 0.01 to 1.
+[info] Bounds for 'levator_scap': 0.01 to 1.
+[info] Bounds for 'longissi_cerv_c4thx': 0.01 to 1.
+[info] Bounds for 'iliocost_cerv_c5rib': 0.01 to 1.
+[info] Bounds for 'supmult-T1-C4': 0.01 to 1.
+[info] Bounds for 'supmult-T1-C5': 0.01 to 1.
+[info] Bounds for 'supmult-T2-C6': 0.01 to 1.
+[info] Bounds for 'deepmult-T1-C5': 0.01 to 1.
+[info] Bounds for 'deepmult-T1-C6': 0.01 to 1.
+[info] Bounds for 'deepmult-T2-C7': 0.01 to 1.
+[info] Bounds for 'deepmult-T2-T1': 0.01 to 1.
+[info] Bounds for 'multifidus_L4_T12': 0.01 to 1.
+[info] Bounds for 'multifidus_L3_T11': 0.01 to 1.
+[info] Bounds for 'multifidus_T12_T10': 0.01 to 1.
+[info] Bounds for 'multifidus_L2_T10': 0.01 to 1.
+[info] Bounds for 'multifidus_T11_T9': 0.01 to 1.
+[info] Bounds for 'multifidus_L1_T9': 0.01 to 1.
+[info] Bounds for 'multifidus_T10_T8': 0.01 to 1.
+[info] Bounds for 'multifidus_T12_T8': 0.01 to 1.
+[info] Bounds for 'multifidus_T9_T7': 0.01 to 1.
+[info] Bounds for 'multifidus_T11_T7': 0.01 to 1.
+[info] Bounds for 'multifidus_T8_T6': 0.01 to 1.
+[info] Bounds for 'multifidus_T10_T6': 0.01 to 1.
+[info] Bounds for 'multifidus_T7_T5': 0.01 to 1.
+[info] Bounds for 'multifidus_T9_T5': 0.01 to 1.
+[info] Bounds for 'multifidus_T6_T4': 0.01 to 1.
+[info] Bounds for 'multifidus_T8_T4': 0.01 to 1.
+[info] Bounds for 'multifidus_T5_T3': 0.01 to 1.
+[info] Bounds for 'multifidus_T7_T3': 0.01 to 1.
+[info] Bounds for 'multifidus_T4_T2': 0.01 to 1.
+[info] Bounds for 'multifidus_T6_T2': 0.01 to 1.
+[info] Bounds for 'multifidus_T3_T1': 0.01 to 1.
+[info] Bounds for 'multifidus_T5_T1': 0.01 to 1.
+[info] Bounds for 'multifidus_T4_C7': 0.01 to 1.
+[info] Bounds for 'stern_mast_L': 0.01 to 1.
+[info] Bounds for 'cleid_mast_L': 0.01 to 1.
+[info] Bounds for 'cleid_occ_L': 0.01 to 1.
+[info] Bounds for 'scalenus_ant_L': 0.01 to 1.
+[info] Bounds for 'scalenus_med_L': 0.01 to 1.
+[info] Bounds for 'scalenus_post_L': 0.01 to 1.
+[info] Bounds for 'long_col_c1thx_L': 0.01 to 1.
+[info] Bounds for 'long_col_c5thx_L': 0.01 to 1.
+[info] Bounds for 'trap_cl_L': 0.01 to 1.
+[info] Bounds for 'trap_acr_scap_L': 0.01 to 1.
+[info] Bounds for 'trap_acr_T1_L': 0.01 to 1.
+[info] Bounds for 'trap_acr_T2_L': 0.01 to 1.
+[info] Bounds for 'trap_acr_T3_L': 0.01 to 1.
+[info] Bounds for 'trap_inf_T4_L': 0.01 to 1.
+[info] Bounds for 'trap_inf_T5_L': 0.01 to 1.
+[info] Bounds for 'trap_inf_T6_L': 0.01 to 1.
+[info] Bounds for 'trap_inf_T7_L': 0.01 to 1.
+[info] Bounds for 'trap_inf_T8_L': 0.01 to 1.
+[info] Bounds for 'trap_inf_T9_L': 0.01 to 1.
+[info] Bounds for 'trap_inf_T10_L': 0.01 to 1.
+[info] Bounds for 'trap_inf_T11_L': 0.01 to 1.
+[info] Bounds for 'trap_inf_T12_L': 0.01 to 1.
+[info] Bounds for 'splen_cap_skl_T1_L': 0.01 to 1.
+[info] Bounds for 'splen_cap_skl_T2_L': 0.01 to 1.
+[info] Bounds for 'splen_cerv_c3_T3_L': 0.01 to 1.
+[info] Bounds for 'splen_cerv_c3_T4_L': 0.01 to 1.
+[info] Bounds for 'splen_cerv_c3_T5_L': 0.01 to 1.
+[info] Bounds for 'splen_cerv_c3_T6_L': 0.01 to 1.
+[info] Bounds for 'semi_cap_sklthx_L': 0.01 to 1.
+[info] Bounds for 'semi_cerv_c3thx_L': 0.01 to 1.
+[info] Bounds for 'levator_scap_L': 0.01 to 1.
+[info] Bounds for 'longissi_cerv_c4thx_L': 0.01 to 1.
+[info] Bounds for 'iliocost_cerv_c5rib_L': 0.01 to 1.
+[info] Bounds for 'supmult-T1-C4_L': 0.01 to 1.
+[info] Bounds for 'supmult-T1-C5_L': 0.01 to 1.
+[info] Bounds for 'supmult-T2-C6_L': 0.01 to 1.
+[info] Bounds for 'deepmult-T1-C5_L': 0.01 to 1.
+[info] Bounds for 'deepmult-T1-C6_L': 0.01 to 1.
+[info] Bounds for 'deepmult-T2-C7_L': 0.01 to 1.
+[info] Bounds for 'deepmult-T2-T1_L': 0.01 to 1.
+[info] Bounds for 'multifidus_L4_T12_L': 0.01 to 1.
+[info] Bounds for 'multifidus_L3_T11_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T12_T10_L': 0.01 to 1.
+[info] Bounds for 'multifidus_L2_T10_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T11_T9_L': 0.01 to 1.
+[info] Bounds for 'multifidus_L1_T9_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T10_T8_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T12_T8_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T9_T7_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T11_T7_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T8_T6_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T10_T6_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T7_T5_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T9_T5_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T6_T4_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T8_T4_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T5_T3_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T7_T3_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T4_T2_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T6_T2_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T3_T1_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T5_T1_L': 0.01 to 1.
+[info] Bounds for 'multifidus_T4_C7_L': 0.01 to 1.
+[info] Bounds for 'SerrAnt1_1_R': 0.01 to 1.
+[info] Bounds for 'SerrAnt2_1_R': 0.01 to 1.
+[info] Bounds for 'SerrAnt2_2_R': 0.01 to 1.
+[info] Bounds for 'SerrAnt3_1_R': 0.01 to 1.
+[info] Bounds for 'SerrAnt4_1_R': 0.01 to 1.
+[info] Bounds for 'SerrAnt5_1_R': 0.01 to 1.
+[info] Bounds for 'SerrAnt6_1_R': 0.01 to 1.
+[info] Bounds for 'SerrAnt7_1_R': 0.01 to 1.
+[info] Bounds for 'SerrAnt8_1_R': 0.01 to 1.
+[info] Bounds for 'SerrAnt9_1_R': 0.01 to 1.
+[info] Bounds for 'SerrAnt1_1_L': 0.01 to 1.
+[info] Bounds for 'SerrAnt2_1_L': 0.01 to 1.
+[info] Bounds for 'SerrAnt2_2_L': 0.01 to 1.
+[info] Bounds for 'SerrAnt3_1_L': 0.01 to 1.
+[info] Bounds for 'SerrAnt4_1_L': 0.01 to 1.
+[info] Bounds for 'SerrAnt5_1_L': 0.01 to 1.
+[info] Bounds for 'SerrAnt6_1_L': 0.01 to 1.
+[info] Bounds for 'SerrAnt7_1_L': 0.01 to 1.
+[info] Bounds for 'SerrAnt8_1_L': 0.01 to 1.
+[info] Bounds for 'SerrAnt9_1_L': 0.01 to 1.
+[info] Bounds for 'DELT1': 0.01 to 1.
+[info] Bounds for 'DELT2': 0.01 to 1.
+[info] Bounds for 'DELT3': 0.01 to 1.
+[info] Bounds for 'SUPSP': 0.01 to 1.
+[info] Bounds for 'INFSP': 0.01 to 1.
+[info] Bounds for 'SUBSC': 0.01 to 1.
+[info] Bounds for 'TMIN': 0.01 to 1.
+[info] Bounds for 'TMAJ': 0.01 to 1.
+[info] Bounds for 'PECM1': 0.01 to 1.
+[info] Bounds for 'PECM2': 0.01 to 1.
+[info] Bounds for 'PECM3': 0.01 to 1.
+[info] Bounds for 'CORB': 0.01 to 1.
+[info] Bounds for 'DELT1_l': 0.01 to 1.
+[info] Bounds for 'DELT2_l': 0.01 to 1.
+[info] Bounds for 'DELT3_l': 0.01 to 1.
+[info] Bounds for 'SUPSP_l': 0.01 to 1.
+[info] Bounds for 'INFSP_l': 0.01 to 1.
+[info] Bounds for 'SUBSC_l': 0.01 to 1.
+[info] Bounds for 'TMIN_l': 0.01 to 1.
+[info] Bounds for 'TMAJ_l': 0.01 to 1.
+[info] Bounds for 'PECM1_l': 0.01 to 1.
+[info] Bounds for 'PECM2_l': 0.01 to 1.
+[info] Bounds for 'PECM3_l': 0.01 to 1.
+[info] Bounds for 'CORB_l': 0.01 to 1.
+[info] Bounds for 'TR1_l': 0.01 to 1.
+[info] Bounds for 'TR2_l': 0.01 to 1.
+[info] Bounds for 'TR3_l': 0.01 to 1.
+[info] Bounds for 'TR4_l': 0.01 to 1.
+[info] Bounds for 'TR5_l': 0.01 to 1.
+[info] Bounds for 'TR1_r': 0.01 to 1.
+[info] Bounds for 'TR2_r': 0.01 to 1.
+[info] Bounds for 'TR3_r': 0.01 to 1.
+[info] Bounds for 'TR4_r': 0.01 to 1.
+[info] Bounds for 'TR5_r': 0.01 to 1.
+[info] Bounds for 'TRIlong_r': 0.01 to 1.
+[info] Bounds for 'TRIlat_r': 0.01 to 1.
+[info] Bounds for 'TRImed_r': 0.01 to 1.
+[info] Bounds for 'ANC_r': 0.01 to 1.
+[info] Bounds for 'SUP_r': 0.01 to 1.
+[info] Bounds for 'BIClong_r': 0.01 to 1.
+[info] Bounds for 'BICshort_r': 0.01 to 1.
+[info] Bounds for 'BRA_r': 0.01 to 1.
+[info] Bounds for 'BRD_r': 0.01 to 1.
+[info] Bounds for 'TRIlong_l': 0.01 to 1.
+[info] Bounds for 'TRIlat_l': 0.01 to 1.
+[info] Bounds for 'TRImed_l': 0.01 to 1.
+[info] Bounds for 'ANC_l': 0.01 to 1.
+[info] Bounds for 'SUP_l': 0.01 to 1.
+[info] Bounds for 'BIClong_l': 0.01 to 1.
+[info] Bounds for 'BICshort_l': 0.01 to 1.
+[info] Bounds for 'BRA_l': 0.01 to 1.
+[info] Bounds for 'BRD_l': 0.01 to 1.
+[info] Bounds for 'elbow_l_actuator': -inf to inf.
+[info] Bounds for 'elbow_r_actuator': -inf to inf.
+[info] Bounds for 'shoulder_elv_r_actuator': -inf to inf.
+[info] Bounds for 'shoulder_rot_r_actuator': -inf to inf.
+[info] Bounds for 'elv_angle_r_actuator': -inf to inf.
+[info] Bounds for 'shoulder_elv_l_actuator': -inf to inf.
+[info] Bounds for 'shoulder_rot_l_actuator': -inf to inf.
+[info] Bounds for 'elv_angle_l_actuator': -inf to inf.
+[info] Bounds for 'pelvis_tilt_actuator': -inf to inf.
+[info] Bounds for 'rib1Ract': -1 to 1.
+[info] Bounds for 'rib2Ract': -1 to 1.
+[info] Bounds for 'rib3Ract': -1 to 1.
+[info] Bounds for 'rib4Ract': -1 to 1.
+[info] Bounds for 'rib5Ract': -1 to 1.
+[info] Bounds for 'rib6Ract': -1 to 1.
+[info] Bounds for 'rib7Ract': -1 to 1.
+[info] Bounds for 'rib8Ract': -1 to 1.
+[info] Bounds for 'rib9Ract': -1 to 1.
+[info] Bounds for 'rib10Ract': -1 to 1.
+[info] Bounds for 'rib1Lact': -1 to 1.
+[info] Bounds for 'rib2Lact': -1 to 1.
+[info] Bounds for 'rib3Lact': -1 to 1.
+[info] Bounds for 'rib4Lact': -1 to 1.
+[info] Bounds for 'rib5Lact': -1 to 1.
+[info] Bounds for 'rib6Lact': -1 to 1.
+[info] Bounds for 'rib7Lact': -1 to 1.
+[info] Bounds for 'rib8Lact': -1 to 1.
+[info] Bounds for 'rib9Lact': -1 to 1.
+[info] Bounds for 'rib10Lact': -1 to 1.
+[warning] SimTK Exception thrown at InteriorPointOptimizer.cpp:265:
+  Optimizer failed: Ipopt: Maximum iterations exceeded (status -1)
+[warning] OPTIMIZATION FAILED...
+[warning] StaticOptimization.record: The optimizer could not find a solution at time = 5.872533.
+[warning] The model appears unsuitable for static optimization.
+Try appending the model with additional force(s) or locking joint(s) to reduce the following acceleration constraint violation(s):
+   pelvis_tilt: constraint violation = -1.58996
+   pelvis_list: constraint violation = 0.241649
+   pelvis_rotation: constraint violation = -20.7481
+   pelvis_tx: constraint violation = 0.315371
+   pelvis_ty: constraint violation = 3.7414
+   pelvis_tz: constraint violation = 1.4691
+   hip_flexion_r: constraint violation = 7.54483
+   hip_adduction_r: constraint violation = 4.51863
+   hip_rotation_r: constraint violation = -14.3491
+   hip_flexion_l: constraint violation = 16.158
+   hip_adduction_l: constraint violation = -1.86207
+   hip_rotation_l: constraint violation = 6.86502
+   knee_angle_r: constraint violation = 41.1644
+   knee_angle_l: constraint violation = 24.2917
+   ankle_angle_r: constraint violation = 198.405
+   ankle_angle_l: constraint violation = 292.153
+   elv_angle_r: constraint violation = -172.016
+   elv_angle_l: constraint violation = -331.799
+   elbow_flex_r: constraint violation = 819.462
+   elbow_flex_l: constraint violation = 880.154
+
+time = 5.872533 Performance = 1.000369466655292 Constraint violation = 1309.1661027812197
+[warning] SimTK Exception thrown at InteriorPointOptimizer.cpp:265:
+  Optimizer failed: Ipopt: Maximum iterations exceeded (status -1)
+[warning] OPTIMIZATION FAILED...
+[warning] StaticOptimization.record: The optimizer could not find a solution at time = 5.939267.
+[warning] The model appears too weak for static optimization.
+Try increasing the strength and/or range of the following force(s):
+   edl_r approaching upper bound of 1
+   ehl_r approaching upper bound of 1
+   tibant_r approaching upper bound of 1
+
+time = 5.939267 Performance = 5.1073198966657705 Constraint violation = 1430.455387627506
+[warning] SimTK Exception thrown at InteriorPointOptimizer.cpp:265:
+  Optimizer failed: Ipopt: Maximum iterations exceeded (status -1)
+[warning] OPTIMIZATION FAILED...
+[warning] StaticOptimization.record: The optimizer could not find a solution at time = 6.006.
+[warning] The model appears unsuitable for static optimization.
+Try appending the model with additional force(s) or locking joint(s) to reduce the following acceleration constraint violation(s):
+   pelvis_tilt: constraint violation = -1.27278
+   pelvis_list: constraint violation = -0.0124915
+   pelvis_rotation: constraint violation = -3.1923
+   pelvis_tx: constraint violation = 0.500997
+   pelvis_ty: constraint violation = 4.65389
+   pelvis_tz: constraint violation = 0.244069
+   hip_flexion_r: constraint violation = 6.3019
+   hip_adduction_r: constraint violation = 2.35353
+   hip_rotation_r: constraint violation = -2.87476
+   hip_flexion_l: constraint violation = 12.5216
+   hip_adduction_l: constraint violation = -0.00373735
+   hip_rotation_l: constraint violation = -1.42418
+   knee_angle_r: constraint violation = 20.008
+   knee_angle_l: constraint violation = 27.7085
+   ankle_angle_r: constraint violation = 158.295
+   ankle_angle_l: constraint violation = 295.125
+   elv_angle_r: constraint violation = -204.144
+   elv_angle_l: constraint violation = -217.412
+   elbow_flex_r: constraint violation = 669.481
+   elbow_flex_l: constraint violation = 641.273
+
+time = 6.006 Performance = 2.80935816829089 Constraint violation = 1030.5085516940733
+[warning] SimTK Exception thrown at InteriorPointOptimizer.cpp:265:
+  Optimizer failed: Ipopt: Maximum iterations exceeded (status -1)
+[warning] OPTIMIZATION FAILED...
+[warning] StaticOptimization.record: The optimizer could not find a solution at time = 6.072733.
+[warning] The model appears too weak for static optimization.
+Try increasing the strength and/or range of the following force(s):
+   edl_l approaching upper bound of 1
+   ehl_l approaching upper bound of 1
+   tibant_l approaching upper bound of 1
+
+time = 6.072733 Performance = 4.241068241490325 Constraint violation = 1346.3807996183843
+[warning] SimTK Exception thrown at InteriorPointOptimizer.cpp:265:
+  Optimizer failed: Ipopt: Maximum iterations exceeded (status -1)
+[warning] OPTIMIZATION FAILED...
+[warning] StaticOptimization.record: The optimizer could not find a solution at time = 6.139467.
+[warning] The model appears too weak for static optimization.
+Try increasing the strength and/or range of the following force(s):
+   edl_l approaching upper bound of 1
+   ehl_l approaching upper bound of 1
+   tibant_l approaching upper bound of 1
+
+time = 6.139467 Performance = 4.114497153250608 Constraint violation = 1268.8883076041127
+[warning] SimTK Exception thrown at InteriorPointOptimizer.cpp:265:
+  Optimizer failed: Ipopt: Maximum iterations exceeded (status -1)
+[warning] OPTIMIZATION FAILED...
+[warning] StaticOptimization.record: The optimizer could not find a solution at time = 6.2062.
+[warning] The model appears too weak for static optimization.
+Try increasing the strength and/or range of the following force(s):
+   edl_l approaching upper bound of 1
+   ehl_l approaching upper bound of 1
+   tibant_l approaching upper bound of 1
+
+time = 6.2062 Performance = 5.847462750334661 Constraint violation = 1029.9891377309439
+[warning] SimTK Exception thrown at InteriorPointOptimizer.cpp:265:
+  Optimizer failed: Ipopt: Maximum iterations exceeded (status -1)
+[warning] OPTIMIZATION FAILED...
+[warning] StaticOptimization.record: The optimizer could not find a solution at time = 6.272933.
+[warning] The model appears too weak for static optimization.
+Try increasing the strength and/or range of the following force(s):
+   edl_l approaching upper bound of 1
+   ehl_l approaching upper bound of 1
+   gasmed_l approaching upper bound of 1
+   tibant_l approaching upper bound of 1
+
+time = 6.272933 Performance = 8.889869089642577 Constraint violation = 1318.8099642343743
+[warning] SimTK Exception thrown at InteriorPointOptimizer.cpp:265:
+  Optimizer failed: Ipopt: Maximum iterations exceeded (status -1)
+[warning] OPTIMIZATION FAILED...
+[warning] StaticOptimization.record: The optimizer could not find a solution at time = 6.339667.
+[warning] The model appears too weak for static optimization.
+Try increasing the strength and/or range of the following force(s):
+   edl_l approaching upper bound of 1
+   gasmed_l approaching upper bound of 1
+   tibant_l approaching upper bound of 1
+
+time = 6.339667 Performance = 4.56493065613466 Constraint violation = 1792.4509444949658

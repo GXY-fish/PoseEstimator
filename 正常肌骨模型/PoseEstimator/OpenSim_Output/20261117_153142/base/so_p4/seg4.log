@@ -1,0 +1,4 @@
+  File "C:\Users\coxfi\Desktop\PoseEstimator\OpenSim_Output\20261117_153142\base\_so_seg_worker.py", line 2
+    """SO ���зֶ� worker���������̼��� opensim + ģ�ͣ���һ�� time_range��"""
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: (unicode error) 'utf-8' codec can't decode byte 0xb2 in position 3: invalid start byte

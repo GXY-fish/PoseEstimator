@@ -1,0 +1,26 @@
+2026-11-17 12:26:12,542 [INFO] main: 启动 PoseEstimator v2.9.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-17 12:26:19,560 [INFO] matplotlib.font_manager: generated new fontManager
+2026-11-17 12:26:24,770 [INFO] pose_engine: 骨架连线 19 条，关键点 17 个
+2026-11-17 12:26:24,770 [INFO] pose_engine: 模型加载完成，运行设备：cpu （CUDA 不可用，已使用 CPU 回退）
+2026-11-17 13:44:22,977 [WARNING] multiview_processor: 使用无标定模式 auto_estimated：['自动自标定：相对 R/t 由本质矩阵分解得到，平移尺度任意；三角化后将用骨长先验锚定，输出标注为 mm_estimated（非米制真值）']
+2026-11-17 13:44:23,824 [INFO] bodycheck: 二维正视图已导出：C:\Users\coxfi\Desktop\PoseEstimator\OpenSim_Output\20261117_122657\multiview\multiview_front_view.png
+2026-11-17 13:44:23,838 [INFO] multiview_processor: 多视角完成：125 帧，有效点 1876/2125，重投影中位 1.33 px
+2026-11-17 15:34:39,887 [WARNING] multiview_processor: 使用无标定模式 auto_estimated：['自动自标定：相对 R/t 由本质矩阵分解得到，平移尺度任意；三角化后将用骨长先验锚定，输出标注为 mm_estimated（非米制真值）']
+2026-11-17 15:34:41,437 [INFO] bodycheck: 二维正视图已导出：C:\Users\coxfi\Desktop\PoseEstimator\OpenSim_Output\20261117_153142\multiview\multiview_front_view.png
+2026-11-17 15:34:41,443 [INFO] multiview_processor: 多视角完成：125 帧，有效点 1876/2125，重投影中位 1.33 px
+2026-11-17 15:42:57,684 [WARNING] multiview_processor: 使用无标定模式 auto_estimated：['自动自标定：相对 R/t 由本质矩阵分解得到，平移尺度任意；三角化后将用骨长先验锚定，输出标注为 mm_estimated（非米制真值）']
+2026-11-17 15:42:58,286 [INFO] bodycheck: 二维正视图已导出：C:\Users\coxfi\Desktop\PoseEstimator\OpenSim_Output\20261117_154122\multiview\multiview_front_view.png
+2026-11-17 15:42:58,289 [INFO] multiview_processor: 多视角完成：125 帧，有效点 1876/2125，重投影中位 1.33 px
+2026-11-17 18:31:43,892 [INFO] main: 启动 PoseEstimator v2.9.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-17 18:31:50,430 [INFO] matplotlib.font_manager: generated new fontManager
+2026-11-17 18:31:55,385 [INFO] pose_engine: 骨架连线 19 条，关键点 17 个
+2026-11-17 18:31:55,385 [INFO] pose_engine: 模型加载完成，运行设备：cpu （CUDA 不可用，已使用 CPU 回退）
+2026-11-17 18:32:24,344 [INFO] pose_engine_3d: 3D 模型加载完成，设备：cpu，窗口 243 帧，步长 81
+2026-11-17 18:34:08,657 [INFO] pose_preprocessor: 单人序列：有效帧 262/262
+2026-11-17 18:34:14,924 [INFO] pose_engine_3d: 3D 推理完成：262 帧，2 窗口，耗时 6.3 秒（41.86 FPS）
+2026-11-17 18:34:14,981 [INFO] video_processor: 3D 阶段完成：262 帧有效，耗时 6.3s
+2026-11-17 19:08:54,305 [INFO] main: 启动 PoseEstimator v2.9.0，应用根目录：C:\Users\coxfi\Desktop\PoseEstimator
+2026-11-17 19:09:02,021 [INFO] matplotlib.font_manager: generated new fontManager
+2026-11-17 19:09:07,802 [INFO] pose_engine: 骨架连线 19 条，关键点 17 个
+2026-11-17 19:09:07,802 [INFO] pose_engine: 模型加载完成，运行设备：cpu （CUDA 不可用，已使用 CPU 回退）
+2026-11-17 19:09:20,413 [INFO] pose_engine_3d: 3D 模型加载完成，设备：cpu，窗口 243 帧，步长 81
