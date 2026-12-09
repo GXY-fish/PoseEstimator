@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<OpenSimDocument Version="30000">
+	<InverseKinematicsTool name="fullbody">
+		<results_directory>./</results_directory>
+		<input_directory />
+		<model_file>model</model_file>
+		<constraint_weight>20</constraint_weight>
+		<accuracy>1e-005</accuracy>
+		<IKTaskSet name="fullbody_IK">
+			<objects>
+				<IKMarkerTask name="RASI">
+					<apply>true</apply>
+					<weight>10</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LASI">
+					<apply>true</apply>
+					<weight>10</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RPSI">
+					<apply>true</apply>
+					<weight>10</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LPSI">
+					<apply>true</apply>
+					<weight>10</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="C7">
+					<apply>true</apply>
+					<weight>0.5</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="CLAV">
+					<apply>true</apply>
+					<weight>0.5</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RACR">
+					<apply>true</apply>
+					<weight>0.5</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LACR">
+					<apply>true</apply>
+					<weight>0.5</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RSJC">
+					<apply>true</apply>
+					<weight>0.5</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LSJC">
+					<apply>true</apply>
+					<weight>0.5</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RUA1">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RUA2">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RUA3">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RLEL">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RMEL">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="REJC">
+					<apply>true</apply>
+					<weight>5</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RFAsuperior">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RFAradius">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RFAulna">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LUA1">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LUA2">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LUA3">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LLEL">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LMEL">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LEJC">
+					<apply>true</apply>
+					<weight>5</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LFAsuperior">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LFAradius">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LFAulna">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RHJC">
+					<apply>true</apply>
+					<weight>5</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RTH1">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RTH2">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RTH3">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RLFC">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RMFC">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RKJC">
+					<apply>true</apply>
+					<weight>5</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RTB1">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RTB2">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RTB3">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RLMAL">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RMMAL">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RAJC">
+					<apply>true</apply>
+					<weight>5</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RCAL">
+					<apply>true</apply>
+					<!-- RTM 足点噪声大/贴地偏置，降权防踝角被拖到上限 -->
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RTOE">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="RMT5">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LHJC">
+					<apply>true</apply>
+					<weight>5</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LTH1">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LTH2">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LTH3">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LLFC">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LMFC">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LKJC">
+					<apply>true</apply>
+					<weight>5</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LTB1">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LTB2">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LTB3">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LLMAL">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LMMAL">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LAJC">
+					<apply>true</apply>
+					<weight>5</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LCAL">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LTOE">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKMarkerTask name="LMT5">
+					<apply>true</apply>
+					<weight>1</weight>
+				</IKMarkerTask>
+				<IKCoordinateTask name="hip_flexion_r">
+					<apply>true</apply>
+					<weight>5</weight>
+					<value_type>from_file</value_type>
+				</IKCoordinateTask>
+				<IKCoordinateTask name="hip_adduction_r">
+					<apply>true</apply>
+					<weight>5</weight>
+					<value_type>from_file</value_type>
+				</IKCoordinateTask>
+				<IKCoordinateTask name="knee_angle_r">
+					<apply>true</apply>
+					<weight>5</weight>
+					<value_type>from_file</value_type>
+				</IKCoordinateTask>
+				<IKCoordinateTask name="hip_flexion_l">
+					<apply>true</apply>
+					<weight>5</weight>
+					<value_type>from_file</value_type>
+				</IKCoordinateTask>
+				<IKCoordinateTask name="hip_adduction_l">
+					<apply>true</apply>
+					<weight>5</weight>
+					<value_type>from_file</value_type>
+				</IKCoordinateTask>
+				<IKCoordinateTask name="knee_angle_l">
+					<apply>true</apply>
+					<weight>5</weight>
+					<value_type>from_file</value_type>
+				</IKCoordinateTask>
+				<IKCoordinateTask name="ankle_angle_r">
+					<apply>true</apply>
+					<weight>5</weight>
+					<value_type>from_file</value_type>
+				</IKCoordinateTask>
+				<IKCoordinateTask name="ankle_angle_l">
+					<apply>true</apply>
+					<weight>5</weight>
+					<value_type>from_file</value_type>
+				</IKCoordinateTask>
+				<IKCoordinateTask name="elv_angle_r">
+					<apply>true</apply>
+					<weight>5</weight>
+					<value_type>from_file</value_type>
+				</IKCoordinateTask>
+				<IKCoordinateTask name="elbow_flex_r">
+					<apply>true</apply>
+					<weight>5</weight>
+					<value_type>from_file</value_type>
+				</IKCoordinateTask>
+				<IKCoordinateTask name="elv_angle_l">
+					<apply>true</apply>
+					<weight>5</weight>
+					<value_type>from_file</value_type>
+				</IKCoordinateTask>
+				<IKCoordinateTask name="elbow_flex_l">
+					<apply>true</apply>
+					<weight>5</weight>
+					<value_type>from_file</value_type>
+				</IKCoordinateTask>
+				<IKCoordinateTask name="pelvis_rotation">
+					<apply>true</apply>
+					<weight>8</weight>
+					<value_type>default_value</value_type>
+					<value>0</value>
+				</IKCoordinateTask>
+				<IKCoordinateTask name="pelvis_list">
+					<apply>true</apply>
+					<weight>8</weight>
+					<value_type>default_value</value_type>
+					<value>0</value>
+				</IKCoordinateTask>
+				<IKCoordinateTask name="hip_rotation_r">
+					<apply>true</apply>
+					<weight>3</weight>
+					<value_type>default_value</value_type>
+					<value>0</value>
+				</IKCoordinateTask>
+				<IKCoordinateTask name="hip_rotation_l">
+					<apply>true</apply>
+					<weight>3</weight>
+					<value_type>default_value</value_type>
+					<value>0</value>
+				</IKCoordinateTask>
+			</objects>
+			<groups />
+		</IKTaskSet>
+		<marker_file>trc</marker_file>
+		<coordinate_file></coordinate_file>
+		<time_range> 0 1</time_range>
+		<report_errors>true</report_errors>
+		<output_motion_file>ik.mot</output_motion_file>
+	</InverseKinematicsTool>
+</OpenSimDocument>
